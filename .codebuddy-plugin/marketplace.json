@@ -1,0 +1,27 @@
+{
+  "name": "workbuddy-marketplace",
+  "owner": {
+    "name": "blatwo",
+    "email": ""
+  },
+  "description": "WorkBuddy 插件市场 - 收录实用的 AI 工作技能插件",
+  "plugins": [
+    {
+      "name": "linux-ssh",
+      "source": {
+        "source": "github",
+        "repo": "blatwo/linux-ssh-plugin"
+      },
+      "description": "Windows端通过plink/pscp操作Linux服务器的SSH技能。支持密码认证，自动查找或下载PuTTY工具，内置首次连接Host Key确认流程。",
+      "version": "1.0.0",
+      "skills": [
+        "./skills/linux-ssh/SKILL.md"
+      ],
+      "author": {
+        "name": "blatwo"
+      },
+      "category": "devops",
+      "keywords": ["ssh", "linux", "plink", "pscp", "putty", "windows", "remote"]
+    }
+  ]
+}
